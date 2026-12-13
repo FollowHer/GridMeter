@@ -34,4 +34,4 @@ build.cmd
 ## 署名
 
 - 项目维护：**FollowHer**
-- README 撰稿：**dot（AI 助手）**
+- README 撰稿：**dot（AI 助手）**、**ChatGPT 6.3 Astra**
