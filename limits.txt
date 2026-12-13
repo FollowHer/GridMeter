@@ -1,0 +1,6 @@
+mock 60 fps retries=111 events=445 min=133.333333 ms peak_1s=8 peak_10s=76 avg=7.4144/s
+mock 144 fps retries=120 events=480 min=123.476790 ms peak_1s=9 peak_10s=81 avg=7.9906/s
+mock 230 fps retries=120 events=481 min=123.476790 ms peak_1s=9 peak_10s=81 avg=8.0119/s
+mock 280 fps retries=120 events=481 min=123.476790 ms peak_1s=9 peak_10s=81 avg=8.0123/s
+mock 500 fps retries=120 events=481 min=123.476790 ms peak_1s=9 peak_10s=81 avg=8.0125/s
+wall clock only, no mouse events: events=486 min=123.476800 ms peak_1s=9 peak_10s=81 avg=8.0986/s
